@@ -11,7 +11,7 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 export const metadata = {
 	title: "About HOA.Help - Condo & HOA Management in Illinois",
 	description:
-		"HOA.Help is the condo and HOA management practice of MKZ Management LLC in Rosemont, IL - reserve-first budgets, published pricing and 24/7 live support for Illinois boards.",
+		"HOA.Help is the condo and HOA management practice of MKZ Management LLC in Rosemont, IL - reserve-first budgets and 24/7 live support for Illinois boards.",
 	alternates: {
 		canonical: "/about",
 	},
