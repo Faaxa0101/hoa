@@ -12,14 +12,14 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 export const metadata = {
 	title: "HOA Accounting & Financial Management in Chicago",
 	description:
-		"HOA accounting, bookkeeping and financial management for Chicago associations - billing, collections, board reports and reserve tracking. Quoted after a free review.",
+		"HOA accounting, bookkeeping and financial management for Chicago associations - billing, collections, board reports and reserves. Free review, written quote.",
 	alternates: {
 		canonical: "/services/hoa-accounting",
 	},
 	openGraph: {
 		title: "HOA Accounting & Financial Management in Chicago | HOA.Help",
 		description:
-			"HOA accounting, bookkeeping and financial management for Chicago associations - billing, collections, board reports and reserve tracking. Quoted after a free review.",
+			"HOA accounting, bookkeeping and financial management for Chicago associations - billing, collections, board reports and reserves. Free review, written quote.",
 		url: "https://www.hoa.help/services/hoa-accounting",
 		images: [
 			{
