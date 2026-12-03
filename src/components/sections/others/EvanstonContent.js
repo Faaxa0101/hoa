@@ -84,7 +84,9 @@ const EvanstonContent = () => {
 								<Link href="/association-management-chicago"> association management program </Link>
 								cover the full scope - collections, financials, the owner
 								portal, reserve planning and vendors - with the board keeping
-								every decision.
+								every decision. The
+								<Link href="/hoa-management-skokie"> Skokie page </Link>
+								covers the next market south along the same building stock.
 							</p>
 						</div>
 					</div>

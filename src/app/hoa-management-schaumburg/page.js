@@ -11,16 +11,16 @@ import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 
 export const metadata = {
-	title: "HOA Management in Schaumburg",
+	title: "HOA & Condo Management in Schaumburg",
 	description:
-		"HOA and townhome association management in Schaumburg, IL - collections, reserve-first budgets, rules enforcement, landscaping and snow. Free call.",
+		"HOA, condo and townhome association management in Schaumburg, IL - collections, reserve-first budgets, rules enforcement, landscaping and snow. Free call.",
 	alternates: {
 		canonical: "/hoa-management-schaumburg",
 	},
 	openGraph: {
-		title: "HOA Management in Schaumburg | HOA.Help",
+		title: "HOA & Condo Management in Schaumburg | HOA.Help",
 		description:
-			"HOA and townhome association management in Schaumburg, IL - collections, reserve-first budgets, rules enforcement, landscaping and snow. Free call.",
+			"HOA, condo and townhome association management in Schaumburg, IL - collections, reserve-first budgets, rules enforcement, landscaping and snow. Free call.",
 		url: "https://www.hoa.help/hoa-management-schaumburg",
 		images: [
 			{
@@ -80,7 +80,7 @@ export default function HoaManagementSchaumburg() {
 					<main>
 						<HeaderSpace />
 						<HeroInner
-							title={"HOA Management in Schaumburg"}
+							title={"HOA & Condo Management in Schaumburg"}
 							text={"Schaumburg, IL"}
 							breadcrums={[
 								{ name: "Schaumburg", path: "/hoa-management-schaumburg" },

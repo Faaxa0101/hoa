@@ -84,7 +84,9 @@ const ArlingtonHeightsContent = () => {
 								<Link href="/association-management-chicago"> association management program </Link>
 								cover the full scope, and the
 								<Link href="/hoa-management-palatine"> Palatine page </Link>
-								shows our work in the neighboring market.
+								and
+								<Link href="/hoa-management-schaumburg"> Schaumburg page </Link>
+								show our work in the neighboring markets.
 							</p>
 						</div>
 					</div>

@@ -19,6 +19,8 @@ const SelfManagedContent = () => {
 						<div className="condo-content-block">
 							<h3>The hybrid model: your board stays in charge</h3>
 							<p>
+								If you are a self-managed condo association looking for a
+								management company, the decision is rarely all or nothing.
 								Self-managed associations usually stall for one of two
 								reasons: the board burns out, or the record-keeping drifts
 								until nobody can reconstruct what happened. The fix is not

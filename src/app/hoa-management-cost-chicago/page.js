@@ -12,14 +12,14 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 export const metadata = {
 	title: "How Much Does HOA Management Cost in Chicago? (2026)",
 	description:
-		"What HOA and condo management costs in Chicago in 2026 - real market ranges, what changes the quote and contract red flags to watch for.",
+		"HOA management in Chicago starts at $250/month for basic financials, $500 for 24/7 support, from $25 per unit for full management. See what changes a quote.",
 	alternates: {
 		canonical: "/hoa-management-cost-chicago",
 	},
 	openGraph: {
 		title: "How Much Does HOA Management Cost in Chicago? (2026) | HOA.Help",
 		description:
-			"What HOA and condo management costs in Chicago in 2026 - real market ranges, what changes the quote and contract red flags to watch for.",
+			"HOA management in Chicago starts at $250/month for basic financials, $500 for 24/7 support, from $25 per unit for full management. See what changes a quote.",
 		url: "https://www.hoa.help/hoa-management-cost-chicago",
 		images: [
 			{

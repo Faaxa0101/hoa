@@ -82,6 +82,8 @@ const SchaumburgContent = () => {
 								<Link href="/association-management-chicago"> association management program </Link>
 								and neighboring
 								<Link href="/hoa-management-palatine"> Palatine page </Link>
+								and
+								<Link href="/hoa-management-arlington-heights"> Arlington Heights page </Link>
 								show the full scope for northwest suburban associations.
 							</p>
 						</div>

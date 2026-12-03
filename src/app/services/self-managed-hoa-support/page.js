@@ -40,6 +40,13 @@ const selfmanagedhoasupportFaqs = [
 	},
 
 	{
+		title:
+			"We are a self-managed condo association looking for a management company - where do we start?",
+		desc: "Start with the free financial and issues review. We look at the books, the open issues and how the board currently works, then show what a hybrid setup would take off the board's plate and what stays. You leave with a written, itemized quote - no obligation.",
+		initActive: false,
+	},
+
+	{
 		title: "How much does it cost?",
 		desc: "Pricing depends on the building - number of units, services and condition. Every board starts with a free financial and issues review, then receives a written quote with no obligation.",
 		initActive: false,

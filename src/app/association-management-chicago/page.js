@@ -35,7 +35,7 @@ export const metadata = {
 
 const associationFaqs = [
 	{
-		title: "What does association management include?",
+		title: "What does a Chicago association management company do?",
 		desc: "Assessment collections and bill pay, real-time financials and board reporting, meeting and records support, the owner portal and document drive, 24/7 live support, reserve-first budgeting and vendor coordination - with every decision staying with the board.",
 		initActive: true,
 	},
