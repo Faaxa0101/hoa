@@ -10,16 +10,16 @@ import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 
 export const metadata = {
-	title: "HOA Accounting & Bookkeeping Services in Chicago",
+	title: "HOA Accounting & Financial Management in Chicago",
 	description:
-		"HOA accounting and bookkeeping in Chicago - assessment billing, collections, bill pay, monthly board reports and reserve tracking. Quoted after a free review.",
+		"HOA accounting, bookkeeping and financial management for Chicago associations - billing, collections, board reports and reserve tracking. Quoted after a free review.",
 	alternates: {
 		canonical: "/services/hoa-accounting",
 	},
 	openGraph: {
-		title: "HOA Accounting & Bookkeeping Services in Chicago | HOA.Help",
+		title: "HOA Accounting & Financial Management in Chicago | HOA.Help",
 		description:
-			"HOA accounting and bookkeeping in Chicago - assessment billing, collections, bill pay, monthly board reports and reserve tracking. Quoted after a free review.",
+			"HOA accounting, bookkeeping and financial management for Chicago associations - billing, collections, board reports and reserve tracking. Quoted after a free review.",
 		url: "https://www.hoa.help/services/hoa-accounting",
 		images: [
 			{
@@ -58,6 +58,18 @@ const hoaaccountingFaqs = [
 	},
 
 	{
+		title: "What is HOA financial management?",
+		desc: "The layer above bookkeeping: budgeting, reserve planning, collections policy, board reporting and the year-end package. Bookkeeping records what happened; financial management sets the plan the board approves and the reports it uses to make decisions.",
+		initActive: false,
+	},
+
+	{
+		title: "Do you handle HOA financial management outside Chicago?",
+		desc: "Yes - associations across Chicago, Skokie, Des Plaines, Park Ridge and the surrounding suburbs, plus more of Illinois. Our office is in Rosemont and the team visits buildings in person.",
+		initActive: false,
+	},
+
+	{
 		title: "Can we start with accounting only and add management later?",
 		desc: "Yes - the same team and systems scale into full condo or association management later without a re-onboarding.",
 		initActive: false,
@@ -67,8 +79,8 @@ const hoaaccountingFaqs = [
 	const serviceSchema = {
 		"@context": "https://schema.org",
 		"@type": "Service",
-		name: "HOA Accounting & Bookkeeping Services in Chicago",
-		serviceType: "HOA accounting and bookkeeping",
+		name: "HOA Accounting & Financial Management in Chicago",
+		serviceType: "HOA accounting, bookkeeping and financial management",
 		provider: {
 			"@type": "ProfessionalService",
 			"@id": "https://www.hoa.help/#organization",
@@ -88,10 +100,10 @@ export default function HoaAccountingServices() {
 					<main>
 						<HeaderSpace />
 						<HeroInner
-							title={"HOA Accounting & Bookkeeping Services in Chicago"}
+							title={"HOA Accounting & Financial Management in Chicago"}
 							text={"HOA Accounting Chicago"}
 							breadcrums={[
-								{ name: "HOA Accounting & Bookkeeping Services in", path: "/services/hoa-accounting" },
+								{ name: "HOA Accounting & Financial Management", path: "/services/hoa-accounting" },
 							]}
 						/>
 						<AccountingContent />

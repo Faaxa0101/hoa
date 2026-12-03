@@ -75,6 +75,27 @@ const AccountingContent = () => {
 						</div>
 
 						<div className="condo-content-block">
+							<h3>HOA financial management, not just bookkeeping</h3>
+							<p>
+								Bookkeeping records what happened; financial management
+								decides what happens next. That means a budget built from the
+								<Link href="/hoa-reserve-study-illinois"> reserve study </Link>,
+								a collections policy the board can defend, reserve
+								contributions reviewed every year, and reporting that shows
+								where the association stands before the meeting starts.
+							</p>
+							<p>
+								We run the same program for associations across Chicago,
+								Skokie, Des Plaines, Park Ridge and the surrounding suburbs -
+								and for more of Illinois, with an office in Rosemont. If your
+								board is comparing what financial management should include,
+								our
+								<Link href="/hoa-management-cost-chicago"> cost guide </Link>
+								explains what changes a quote.
+							</p>
+						</div>
+
+						<div className="condo-content-block">
 							<h3>Bookkeeping alone, or the full program</h3>
 							<p>
 								Some boards only need the financial side handled - that's our
