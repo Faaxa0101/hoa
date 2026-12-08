@@ -30,7 +30,7 @@ const buildings = [
 	{
 		title: "Kristina Courtyards Condominium Association",
 		desc: "9450 W Lawrence Ave, Schiller Park, IL",
-		img: "/images/buildings/kristina-courtyards.webp",
+		img: "/images/buildings/kristina-courtyards-v2.webp",
 	},
 	{
 		title: "East End Ventures",
