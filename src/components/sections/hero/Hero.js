@@ -43,10 +43,10 @@ const Hero = () => {
 					<div className="banner-img">
 						<Image
 							data-speed="0.8"
-							src="/images/hero/hoa-hero-il-expert.webp"
-							alt="Chicago skyline - HOA and condo management in Illinois by HOA.Help"
-							width={945}
-							height={793}
+							src="/images/hero/chicago-brick-condo-buildings-hero.webp"
+							alt="Brick condo and apartment buildings on a tree-lined Chicago street - HOA and condo management in Chicago by HOA.Help"
+							width={1100}
+							height={825}
 							priority
 							sizes="(max-width: 991px) 100vw, 46vw"
 						/>

@@ -95,7 +95,7 @@ const organizationSchema = {
 	legalName: "MKZ Management LLC",
 	url: "https://www.hoa.help",
 	logo: "https://www.hoa.help/images/logos/hoa-help-logo.png",
-	image: "https://www.hoa.help/images/hero/hoa-hero-il-expert.webp",
+	image: "https://www.hoa.help/images/hero/chicago-brick-condo-buildings-hero.webp",
 	telephone: "+1-847-773-0026",
 	email: "hello@hoa.help",
 	priceRange: "Starting from $250 per month",
