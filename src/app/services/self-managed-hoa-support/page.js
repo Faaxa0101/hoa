@@ -47,6 +47,12 @@ const selfmanagedhoasupportFaqs = [
 	},
 
 	{
+		title: "What HOA management companies serve small associations in Illinois?",
+		desc: "HOA.Help does. Small self-managed associations are our focus: the lighter support tiers cover collections, bill pay, monthly financials and the owner portal while the board keeps every decision, and services can scale up later. We serve Illinois only, and every engagement starts with a free financial and issues review.",
+		initActive: false,
+	},
+
+	{
 		title: "How much does it cost?",
 		desc: "Pricing depends on the building - number of units, services and condition. Every board starts with a free financial and issues review, then receives a written quote with no obligation.",
 		initActive: false,

@@ -39,7 +39,11 @@ const AssociationContent = () => {
 								modeled honestly, and large projects get planned years ahead
 								instead of discovered in a crisis. When a loan or special
 								assessment is genuinely necessary, the board gets the numbers
-								and options early enough to decide calmly.
+								and options early enough to decide calmly. The financial
+								side of that work - collections, bookkeeping and board
+								reporting - is covered in detail on our
+								<Link href="/services/hoa-accounting"> HOA accounting and financial management </Link>
+								page.
 							</p>
 						</div>
 

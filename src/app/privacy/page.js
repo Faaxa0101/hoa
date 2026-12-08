@@ -13,6 +13,20 @@ export const metadata = {
 	alternates: {
 		canonical: "/privacy",
 	},
+	openGraph: {
+		title: "Privacy Policy | HOA.Help",
+		description:
+			"Privacy Policy of MKZ Management LLC, doing business as HOA.Help - text messaging consent, what we collect, how we use and store it, and your rights.",
+		url: "https://www.hoa.help/privacy",
+		images: [
+			{
+				url: "/images/og/hoa-help-og.png",
+				width: 1200,
+				height: 630,
+				alt: "HOA.Help",
+			},
+		],
+	},
 };
 
 export default function Privacy() {
