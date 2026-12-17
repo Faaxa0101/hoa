@@ -9,15 +9,15 @@ START: Hero CSS
 .banner-area {
 	display: flex;
 	flex-wrap: wrap;
-	min-height: 792px;
+	min-height: 675px;
 	@media #{$xl, $lg} {
-		min-height: 700px;
+		min-height: 600px;
 	}
 }
 .banner-left-box {
 	background-color: var(--tj-color-theme-dark);
 	border-radius: 12px;
-	padding: 70px;
+	padding: 60px;
 	width: calc(50% - 15px);
 	margin-inline-end: 15px;
 	position: relative;
@@ -87,19 +87,19 @@ START: Hero CSS
 			font-weight: var(--tj-fw-medium);
 		}
 		@media #{$xxl} {
-			font-size: 68px;
-		}
-		@media #{$xl} {
 			font-size: 58px;
 		}
-		@media #{$lg} {
+		@media #{$xl} {
 			font-size: 50px;
 		}
+		@media #{$lg} {
+			font-size: 44px;
+		}
 		@media #{$md, $sm} {
-			font-size: 45px;
+			font-size: 40px;
 		}
 		@media #{$xs} {
-			font-size: 38px;
+			font-size: 34px;
 		}
 	}
 	.banner-link {
